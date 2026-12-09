@@ -1,0 +1,33 @@
+{
+  "name": "George's Tetris",
+  "slug": "george-s-tetris-0361",
+  "appType": "native_apk",
+  "platforms": [
+    "android",
+    "ios_pwa"
+  ],
+  "version": "1.0.0",
+  "category": "family",
+  "price": "Free",
+  "description": "George's Tetris is a chunky neon block-stacking game with a classic 10×20 well, hard drops, ghost pieces and line-clear juice — plus quick 6-letter rooms so friends can race live and jam each other with garbage rows. Full standalone native ",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "george-s-tetris-0361.apk",
+  "pricing": "Free",
+  "networkAllow": [
+    "https://tinkercraft.xyz"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "kidSafe": true,
+  "audience": "kid_safe",
+  "capabilities": {
+    "storage": true
+  },
+  "ownerPrivyIdSha256": "3bf850fc81ee6304de2840737f4ed165e2752a9bd4200bc33799b83540ed088c"
+}
